@@ -1,5 +1,9 @@
 # Cinder Wiki
 
+<div align="center">
+<img width="600" height="200" src="https://i.imgur.com/FY9ARDt.png" img>
+</div>
+
 Cinder is a client-side Minecraft mod that reduces particle work by skipping particles that are too far away, outside the camera view, or hidden behind blocks. It also offers particle limits and optional visual and physics optimizations.
 
 ## Pages
